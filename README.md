@@ -1,4 +1,4 @@
-# TaskFlow – To-Do List Web App
+# TaskFlow – To-Do List Web Application
 
 A responsive task manager built with HTML, CSS and vanilla JavaScript.
 
